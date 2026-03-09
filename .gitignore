@@ -1,0 +1,27 @@
+# Clefs et fichiers sensibles
+clef-aes-128
+clef.pem
+public.pem
+*.enc
+
+# Fichiers de test
+message.txt
+message_rsa.txt
+
+# Repos clonés (publics, pas besoin de les re-push)
+aeskeyfind/
+rsakeyfind/
+CryKeX/
+AES-REX/
+
+# Scripts temporaires
+gdb_dump.sh
+run_aesrex.sh
+debug_aesrex.sh
+debug_aesrex2.sh
+extract_aeskey_registers.sh
+generate_rapport.py
+
+# Divers
+*.bin
+/tmp/
